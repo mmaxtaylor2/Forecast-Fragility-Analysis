@@ -6,6 +6,12 @@ https://docs.google.com/spreadsheets/d/1sB2QI01yXh4OXWMgRuGweWf8i5V5frPYRd5M93UY
 
 ---
 
+## At a Glance
+
+*Forecast Fragility Score (FedEx vs. Starbucks)*
+
+![Forecast Fragility Score](assets/forecast-fragility-score.png)
+
 ## Business Question
 Public company guidance drives investor expectations, internal budgets, and capital allocation decisions — yet forecasts often fail at macro and operating inflection points.
 
@@ -106,8 +112,6 @@ The primary analytical model is maintained in Google Sheets and linked above.
 
 *Screenshots reflect executive-level outputs used to assess forecast credibility and earnings risk.*
 
-### Forecast Fragility Score (FedEx vs. Starbucks)
-![Forecast Fragility Score](assets/forecast-fragility-score.png)
 
 ### FedEx — Next Miss Simulation
 ![FedEx Next Miss Simulation](assets/next-miss-simulation-FedEx.png)

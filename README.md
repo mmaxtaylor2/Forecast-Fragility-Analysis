@@ -8,9 +8,10 @@ https://docs.google.com/spreadsheets/d/1sB2QI01yXh4OXWMgRuGweWf8i5V5frPYRd5M93UY
 
 ## At a Glance
 
-*Forecast Fragility Score (FedEx vs. Starbucks)*
+![Forecast fragility scores](assets/fragility_scores.svg)
 
-![Forecast Fragility Score](assets/forecast-fragility-score.png)
+- FedEx scores **3.8 of 5**: its guidance leans on one-time restructuring savings (DRIVE) and a rigid cost base
+- Starbucks scores **2.4**: demand is harder to call, but costs flex more and the story management tells is more consistent
 
 ## Business Question
 Public company guidance drives investor expectations, internal budgets, and capital allocation decisions — yet forecasts often fail at macro and operating inflection points.
@@ -121,3 +122,6 @@ The primary analytical model is maintained in Google Sheets and linked above.
 
 ### Internal Executive Memo View (Optional)
 ![Internal Memo](assets/internal-memo.png)
+
+### Forecast Fragility Score (FedEx vs. Starbucks)
+![Forecast Fragility Score](assets/forecast-fragility-score.png)

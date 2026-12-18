@@ -83,7 +83,9 @@ This project demonstrates how earnings risk can be identified *before* misses oc
 
 ---
 
-## Appendix: Model Screenshots (Executive Review Views)
+## Appendix: Model Screenshots
+
+*Note: the guidance history now compares full-year guidance on a quarterly basis (guidance ÷ 4) and corrects three guidance dates. Screenshots predate that change; the linked Google Sheet is current.* (Executive Review Views)
 
 *Screenshots reflect executive-level outputs used to assess forecast credibility and earnings risk.*
 

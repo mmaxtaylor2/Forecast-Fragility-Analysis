@@ -11,7 +11,7 @@ Companies usually miss guidance because of assumptions that were shaky well befo
 **What I found**
 - **FedEx scores 3.8 of 5, the more fragile of the two.** Its guidance leans on one-time savings from the DRIVE restructuring program and a cost base that doesn't flex much
 - **Starbucks scores 2.4.** Demand is harder to call, but its costs move more with sales and management's story has stayed consistent
-- **FedEx's revenue vs. its own guidance:** on a quarterly basis (full-year guidance ÷ 4), FedEx ran 2–4% below pace in FY2024. FY2025 opened 5% below, then ran 1–2% above once guidance was cut
+- **FedEx's revenue vs. its own guidance:** on a quarterly basis (full-year guidance ÷ 4), FedEx ran 2–4% below pace in FY2024. FY2025 opened 8% below, then ran 1–2% above once guidance was cut
 
 **How the score works:** each company gets 1–5 on demand predictability, cost flexibility, reliance on one-time items, management control and how consistent the guidance story has been. The score is the average. A next-miss simulation then shows which assumption would cause the next miss if it slipped.
 

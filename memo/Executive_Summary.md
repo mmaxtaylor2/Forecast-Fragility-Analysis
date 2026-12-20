@@ -52,7 +52,7 @@ FedEx scores as the more fragile of the two. Its FY2025 guidance leans heavily o
 - Rigid cost structure during a strategic reset (4 of 5)
 - Guidance story that has shifted as the plan evolved (4 of 5)
 
-FedEx's revenue ran 2–4% below its own quarterly guidance pace through FY2024 and opened FY2025 5% below it before guidance was cut. If the DRIVE savings land late or volume weakens, there is little left in the cost base to absorb it.
+FedEx's revenue ran 2–4% below its own quarterly guidance pace through FY2024 and opened FY2025 8% below it before guidance was cut. If the DRIVE savings land late or volume weakens, there is little left in the cost base to absorb it.
 
 ---
 

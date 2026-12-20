@@ -45,43 +45,40 @@ The framework is applied to **FedEx** and **Starbucks** following FY2025 Q4 resu
 
 ## Key Findings
 
-### FedEx — Lower Forecast Fragility
-FedEx exhibits **low to moderate forecast fragility**, with recent earnings performance driven primarily by controllable internal levers:
+### FedEx: Elevated Forecast Fragility (score 3.8 of 5)
+FedEx scores as the more fragile of the two. Its FY2025 guidance leans heavily on savings from the DRIVE restructuring program, which are one-time by nature, and its network cost base does not flex much when volume softens.
 
-- Structural cost reductions under the DRIVE program  
-- Network efficiency improvements  
-- Capital discipline and margin-focused execution  
+- Heavy reliance on one-time restructuring savings (scored 5 of 5)
+- Rigid cost structure during a strategic reset (4 of 5)
+- Guidance story that has shifted as the plan evolved (4 of 5)
 
-While revenue growth remains modest, margin performance has proven resilient. Downside risk is more likely to emerge from external demand softness rather than internal execution failure, resulting in relatively stable guidance under moderate uncertainty.
+FedEx's revenue ran 2–4% below its own quarterly guidance pace through FY2024 and opened FY2025 5% below it before guidance was cut. If the DRIVE savings land late or volume weakens, there is little left in the cost base to absorb it.
 
 ---
 
-### Starbucks — Elevated Forecast Fragility
-Starbucks exhibits **elevated forecast fragility**, despite a return to positive global comparable sales growth in Q4 FY2025.
+### Starbucks: Moderate Forecast Fragility (score 2.4 of 5)
+Starbucks scores lower. Demand is harder to call while traffic recovers, but its costs move more with sales, management has more control over the levers it is pulling (labor deployment, promotions, menu), and its guidance story has stayed consistent.
 
-Earnings outcomes remain highly sensitive to:
-- Labor cost inflation  
-- Promotional intensity  
-- Restructuring activity  
-- Traffic recovery and consumer behavior  
-
-As a result, earnings performance depends on multi-quarter execution and behavioral recovery rather than near-term controllable levers, increasing sensitivity to small assumption errors and raising the risk of forecast volatility.
+The main risks to watch are:
+- Labor cost inflation
+- Promotional intensity
+- Traffic recovery and consumer behavior
 
 ---
 
 ## Key Insight
-Forecast risk is **asymmetric across companies**, even when topline performance appears similar.
+Forecast risk is not the same across companies, even when headline results look similar.
 
-- FedEx’s earnings outlook is anchored by controllable cost and efficiency levers, producing more stable guidance  
-- Starbucks remains in a transition phase where labor, promotions, and traffic recovery introduce materially higher sensitivity to assumption error  
+- FedEx's outlook depends on one-time savings and a rigid cost base, so a small slip in either can turn into a miss
+- Starbucks faces real demand uncertainty, but a more flexible cost base and steadier guidance make its forecast harder to break
 
-By isolating where forecasts are most fragile, this framework allows planning teams and investors to distinguish between **durable guidance** and guidance that is structurally vulnerable to future misses.
+By isolating where forecasts are most fragile, this framework helps planning teams and investors tell **durable guidance** apart from guidance that is vulnerable to the next miss.
 
 ---
 
 ## Conclusion
 Forecast failures are rarely sudden. They develop gradually as assumptions lose stability.
 
-This project demonstrates that earnings risk can be evaluated *before* misses occur by identifying which guidance inputs are most fragile. Companies that anchor forecasts to controllable levers exhibit more durable guidance, while those dependent on behavioral recovery and external conditions face greater volatility.
+This project demonstrates that earnings risk can be evaluated *before* misses occur by identifying which guidance inputs are most fragile. Guidance that rests on one-time items and a rigid cost base breaks more easily than guidance backed by costs that flex with demand.
 
 For FP&A and strategy teams, understanding forecast fragility is

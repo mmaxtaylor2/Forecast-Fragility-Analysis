@@ -1,8 +1,6 @@
 # Forecast Fragility Analysis
 
-**Skills:** Google Sheets · guidance vs. actuals analysis · variance bridges · scoring frameworks · FP&A forecasting
-
-**Keywords:** Forecasting · Guidance analysis · Variance analysis · Risk assessment · Earnings analysis
+**Skills:** Google Sheets · guidance vs. actuals analysis · variance bridges · scoring frameworks · FP&A forecasting · variance analysis · risk assessment
 
 Companies usually miss guidance because of assumptions that were shaky well before the miss. I wanted a way to score that ahead of time, so I built a 1–5 fragility score (higher = more fragile) and applied it to FedEx and Starbucks after their FY2025 results.
 

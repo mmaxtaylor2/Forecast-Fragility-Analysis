@@ -2,6 +2,8 @@
 
 **Skills:** Google Sheets · guidance vs. actuals analysis · variance bridges · scoring frameworks · FP&A forecasting
 
+**Keywords:** Forecasting · Guidance analysis · Variance analysis · Risk assessment · Earnings analysis
+
 Companies usually miss guidance because of assumptions that were shaky well before the miss. I wanted a way to score that ahead of time, so I built a 1–5 fragility score (higher = more fragile) and applied it to FedEx and Starbucks after their FY2025 results.
 
 **Model (Google Sheets, view only):** [open the model](https://docs.google.com/spreadsheets/d/1sB2QI01yXh4OXWMgRuGweWf8i5V5frPYRd5M93UYoek/edit?usp=sharing)
